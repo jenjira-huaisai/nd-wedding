@@ -57,11 +57,13 @@ html.viewer-open, html.viewer-open body { overflow: hidden; }
 
 .viewer-stage {
   position: relative; min-height: 0; overflow: hidden;
-  display: grid; place-items: center; padding: 0 72px;
   touch-action: none; user-select: none; -webkit-user-select: none;
 }
+/* The photo is placed inside the stage box, so it always fits the screen whatever its shape. */
 .viewer-stage img {
-  max-width: 100%; max-height: 100%; object-fit: contain;
+  position: absolute; inset: 0; margin: auto;
+  width: auto; height: auto;
+  max-width: calc(100% - 144px); max-height: calc(100% - 16px); object-fit: contain;
   box-shadow: 0 20px 60px rgba(0, 0, 0, .4);
   transition: opacity .3s ease, transform .25s ease;
   -webkit-user-drag: none; cursor: zoom-in;
@@ -104,7 +106,7 @@ html.viewer-open, html.viewer-open body { overflow: hidden; }
 .viewer-all button { aspect-ratio: 3 / 4; opacity: .85; }
 
 @media (max-width: 600px) {
-  .viewer-stage { padding: 0 6px; }
+  .viewer-stage img { max-width: calc(100% - 12px); }
   .viewer-nav, .viewer-tools .v-wide { display: none; }
   .viewer-thumbs { justify-content: flex-start; }
   .viewer-thumbs button { width: 40px; height: 54px; }
