@@ -27,15 +27,18 @@ window.WEDDING_CONFIG = {
   songArtist: "Shane Filan",
   songLink: "https://open.spotify.com/track/0lUdYoSr8Hm3GL0HZld4ac?si=06589a105504444d",
 
-  gallery: [
-    { src: "assets/images/photo-01.webp", alt: "ธิดาพรและวันชนะยืนเคียงกันในระเบียงดอกไม้" },
-    { src: "assets/images/photo-02.webp", alt: "มือของคู่บ่าวสาวที่จับกัน" },
-    { src: "assets/images/photo-03.webp", alt: "เจ้าบ่าวจูบหน้าผากเจ้าสาว" },
-    { src: "assets/images/photo-05.webp", alt: "เจ้าสาวเงยหน้ามองเจ้าบ่าว" },
-    { src: "assets/images/photo-06.webp", alt: "เจ้าสาวนั่งบนเก้าอี้ เจ้าบ่าวยืนข้างกัน" },
-    { src: "assets/images/photo-07.webp", alt: "คู่บ่าวสาวหน้าซุ้มประตูโค้ง" },
-    { src: "assets/images/photo-08.webp", alt: "คู่บ่าวสาวเดินจับมือกันบนพื้นหินอ่อน" },
-    { src: "assets/images/photo-09.webp", alt: "คู่บ่าวสาวยืนเคียงกัน" },
-    { src: "assets/images/photo-10.webp", alt: "เจ้าสาวถือช่อดอกไม้เคียงข้างเจ้าบ่าว" }
+  // Photo galleries. Each photo: the large file for the full-screen viewer (src), a small one for
+  // the grid (thumb), its size in pixels (width, height, so the grid lays out before photos load)
+  // and a short description (alt). The order here is the order on the page.
+  weddingGallery: [
+    { src: "assets/images/photo-01.webp", thumb: "assets/images/thumbs/photo-01.webp", width: 900, height: 1350, alt: "ธิดาพรและวันชนะยืนเคียงกันในระเบียงดอกไม้" },
+    { src: "assets/images/photo-02.webp", thumb: "assets/images/thumbs/photo-02.webp", width: 560, height: 700, alt: "มือของคู่บ่าวสาวที่จับกัน" },
+    { src: "assets/images/photo-03.webp", thumb: "assets/images/thumbs/photo-03.webp", width: 720, height: 900, alt: "เจ้าบ่าวจูบหน้าผากเจ้าสาว" },
+    { src: "assets/images/photo-05.webp", thumb: "assets/images/thumbs/photo-05.webp", width: 1100, height: 733, alt: "เจ้าสาวเงยหน้ามองเจ้าบ่าว" },
+    { src: "assets/images/photo-06.webp", thumb: "assets/images/thumbs/photo-06.webp", width: 900, height: 1350, alt: "เจ้าสาวนั่งบนเก้าอี้ เจ้าบ่าวยืนข้างกัน" },
+    { src: "assets/images/photo-07.webp", thumb: "assets/images/thumbs/photo-07.webp", width: 1100, height: 733, alt: "คู่บ่าวสาวหน้าซุ้มประตูโค้ง" },
+    { src: "assets/images/photo-08.webp", thumb: "assets/images/thumbs/photo-08.webp", width: 900, height: 1350, alt: "คู่บ่าวสาวเดินจับมือกันบนพื้นหินอ่อน" },
+    { src: "assets/images/photo-09.webp", thumb: "assets/images/thumbs/photo-09.webp", width: 1100, height: 733, alt: "คู่บ่าวสาวยืนเคียงกัน" },
+    { src: "assets/images/photo-10.webp", thumb: "assets/images/thumbs/photo-10.webp", width: 900, height: 1350, alt: "เจ้าสาวถือช่อดอกไม้เคียงข้างเจ้าบ่าว" }
   ]
 };

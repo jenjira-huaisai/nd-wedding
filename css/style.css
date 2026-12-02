@@ -78,9 +78,6 @@ button { font: inherit; color: inherit; }
 .btn-line:hover { background: var(--gold); color: #fff; }
 .btn-line svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .text-link { color: var(--gold); font-size: .85rem; font-weight: 400; text-decoration: underline; text-underline-offset: 4px; }
-.round-btn { width: 44px; height: 44px; border-radius: 50%; padding: 0; cursor: pointer; display: grid; place-items: center; border: 1px solid var(--gold-light); background: rgba(255, 255, 255, .94); color: var(--gold); transition: background .2s, color .2s; }
-.round-btn:hover { background: var(--gold); color: #fff; }
-.round-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Cover ---------- */
 .cover { display: none; }
@@ -190,14 +187,7 @@ button { font: inherit; color: inherit; }
 .step-name { color: var(--ink); font-weight: 400; }
 
 /* ---------- Gallery ---------- */
-.gallery { background: var(--paper-2); padding-block: clamp(40px, 6vw, 64px) clamp(32px, 5vw, 48px); }
-.gallery-track { display: flex; gap: 14px; margin-top: 26px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px calc(50% - 130px); position: relative; z-index: 2; }
-.gallery-track::-webkit-scrollbar { display: none; }
-.slide { flex: 0 0 260px; aspect-ratio: 4 / 5; padding: 0; border: 0; border-radius: 6px; overflow: hidden; background: var(--blue-wash); box-shadow: var(--shadow); cursor: pointer; scroll-snap-align: center; opacity: .7; transform: scale(.95); transition: opacity .4s var(--ease), transform .4s var(--ease); }
-.slide.is-active { opacity: 1; transform: none; }
-.slide img { width: 100%; height: 100%; object-fit: cover; }
-.gallery-controls { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 22px; }
-.gallery-count { font-family: var(--label); font-weight: 500; font-size: 1rem; letter-spacing: .2em; min-width: 80px; text-align: center; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+.gallery { background: var(--paper-2); padding-block: clamp(40px, 6vw, 64px) clamp(40px, 6vw, 64px); }
 
 /* ---------- Location ---------- */
 .location { background: var(--white); padding-block: clamp(36px, 6vw, 64px); }

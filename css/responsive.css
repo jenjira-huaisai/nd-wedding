@@ -29,8 +29,6 @@
   .loc-copy { align-items: center; text-align: center; order: -1; }
   .loc-actions { justify-content: center; }
   .song-grid { grid-template-columns: minmax(0, 1fr); justify-items: center; }
-  .slide { flex-basis: 230px; }
-  .gallery-track { padding-inline: calc(50% - 115px); }
 }
 
 @media (max-width: 560px) {
@@ -41,8 +39,6 @@
   .step { flex-direction: row; text-align: left; gap: 18px; align-items: center; }
   .step svg { width: 84px; height: 84px; flex: none; }
   .step-text { display: flex; flex-direction: column; gap: 2px; }
-  .slide { flex-basis: 200px; }
-  .gallery-track { padding-inline: calc(50% - 100px); }
   .player { padding: 12px 14px; }
 }
 
