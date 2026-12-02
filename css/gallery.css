@@ -16,6 +16,17 @@
 .jg-more { display: flex; justify-content: center; margin-top: 22px; }
 .jg-more[hidden] { display: none; }
 
+/* ---------- Casual gallery: light denim ground with a stitched line ---------- */
+.casual {
+  padding-block: clamp(44px, 7vw, 76px);
+  background:
+    repeating-linear-gradient(45deg, rgba(62, 95, 143, .035) 0 2px, transparent 2px 7px),
+    linear-gradient(180deg, #EEF3FA, #E3ECF7);
+}
+.stitch { display: block; width: min(260px, 60%); margin-top: 12px; border-top: 2px dashed rgba(176, 139, 67, .6); }
+.casual .jg-tile { box-shadow: 0 6px 16px rgba(44, 70, 112, .14); }
+.casual .jg-tile:hover::after, .casual .jg-tile:focus-visible::after { box-shadow: inset 0 0 0 3px #5C7FAF; }
+
 /* ---------- Full-screen photo viewer (js/viewer.js) ---------- */
 html.viewer-open, html.viewer-open body { overflow: hidden; }
 .viewer {

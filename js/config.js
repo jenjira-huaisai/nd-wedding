@@ -30,6 +30,30 @@ window.WEDDING_CONFIG = {
   // Photo galleries. Each photo: the large file for the full-screen viewer (src), a small one for
   // the grid (thumb), its size in pixels (width, height, so the grid lays out before photos load)
   // and a short description (alt). The order here is the order on the page.
+  // White T-shirt and blue jeans shoot
+  casualGallery: [
+    { src: "assets/images/casual/casual-01.webp", thumb: "assets/images/casual/thumbs/casual-01.webp", width: 936, height: 1300, alt: "ยืนคู่กันหน้ากำแพงต้นไม้ เจ้าสาวถือช่อดอกไม้" },
+    { src: "assets/images/casual/casual-02.webp", thumb: "assets/images/casual/thumbs/casual-02.webp", width: 975, height: 1300, alt: "ยืนคู่กันในบ้านไม้สีส้มริมหน้าต่าง" },
+    { src: "assets/images/casual/casual-03.webp", thumb: "assets/images/casual/thumbs/casual-03.webp", width: 890, height: 1300, alt: "เดินจับมือกันบนทางเดินในสวน" },
+    { src: "assets/images/casual/casual-04.webp", thumb: "assets/images/casual/thumbs/casual-04.webp", width: 975, height: 1300, alt: "นั่งคู่กันอวดแหวนแต่งงานใต้ท้องฟ้าสีฟ้า" },
+    { src: "assets/images/casual/casual-05.webp", thumb: "assets/images/casual/thumbs/casual-05.webp", width: 968, height: 1300, alt: "เจ้าสาวสวมผ้าคลุมผมหันหน้าเข้าหาเจ้าบ่าว" },
+    { src: "assets/images/casual/casual-06.webp", thumb: "assets/images/casual/thumbs/casual-06.webp", width: 809, height: 1300, alt: "เจ้าสาวสวมผ้าคลุมผมจับมือเจ้าบ่าวหน้ากำแพงต้นไม้" },
+    { src: "assets/images/casual/casual-07.webp", thumb: "assets/images/casual/thumbs/casual-07.webp", width: 975, height: 1300, alt: "ถือช่อดอกไม้ด้วยกันหน้ากำแพงต้นไม้" },
+    { src: "assets/images/casual/casual-08.webp", thumb: "assets/images/casual/thumbs/casual-08.webp", width: 940, height: 1300, alt: "ยิ้มให้กล้องหน้ากำแพงต้นไม้" },
+    { src: "assets/images/casual/casual-09.webp", thumb: "assets/images/casual/thumbs/casual-09.webp", width: 869, height: 1300, alt: "เจ้าสาวยื่นช่อดอกไม้มาข้างหน้า" },
+    { src: "assets/images/casual/casual-10.webp", thumb: "assets/images/casual/thumbs/casual-10.webp", width: 997, height: 1300, alt: "ยืนคู่กันเต็มตัวหน้ากำแพงต้นไม้" },
+    { src: "assets/images/casual/casual-11.webp", thumb: "assets/images/casual/thumbs/casual-11.webp", width: 845, height: 1300, alt: "ยืนเคียงกันเต็มตัว เจ้าสาวสวมผ้าคลุมผม" },
+    { src: "assets/images/casual/casual-12.webp", thumb: "assets/images/casual/thumbs/casual-12.webp", width: 976, height: 1300, alt: "นั่งและยืนคู่กันในบ้านไม้สีส้ม" },
+    { src: "assets/images/casual/casual-13.webp", thumb: "assets/images/casual/thumbs/casual-13.webp", width: 1000, height: 1250, alt: "นั่งคู่กันใต้ผ้าม่านสีขาวกับท้องฟ้าสีฟ้า" },
+    { src: "assets/images/casual/casual-14.webp", thumb: "assets/images/casual/thumbs/casual-14.webp", width: 975, height: 1300, alt: "ยืนคู่กันในสวนส้ม" },
+    { src: "assets/images/casual/casual-15.webp", thumb: "assets/images/casual/thumbs/casual-15.webp", width: 975, height: 1300, alt: "นั่งบนเสื่อในสวนส้ม เจ้าบ่าวชูผลส้ม" },
+    { src: "assets/images/casual/casual-16.webp", thumb: "assets/images/casual/thumbs/casual-16.webp", width: 975, height: 1300, alt: "นั่งเอนตัวพักในสวนส้ม" },
+    { src: "assets/images/casual/casual-17.webp", thumb: "assets/images/casual/thumbs/casual-17.webp", width: 932, height: 1300, alt: "ยืนกอดกันใต้ต้นส้ม" },
+    { src: "assets/images/casual/casual-18.webp", thumb: "assets/images/casual/thumbs/casual-18.webp", width: 975, height: 1300, alt: "เดินจับมือกันในสวนใต้ท้องฟ้าสดใส" },
+    { src: "assets/images/casual/casual-19.webp", thumb: "assets/images/casual/thumbs/casual-19.webp", width: 975, height: 1300, alt: "ยืนพิงกันในบ้านไม้สีส้ม" }
+  ],
+
+  // Thai wedding outfits
   weddingGallery: [
     { src: "assets/images/photo-01.webp", thumb: "assets/images/thumbs/photo-01.webp", width: 900, height: 1350, alt: "ธิดาพรและวันชนะยืนเคียงกันในระเบียงดอกไม้" },
     { src: "assets/images/photo-02.webp", thumb: "assets/images/thumbs/photo-02.webp", width: 560, height: 700, alt: "มือของคู่บ่าวสาวที่จับกัน" },

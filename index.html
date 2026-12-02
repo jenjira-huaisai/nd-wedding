@@ -117,15 +117,16 @@
     <a class="logo" href="#home" aria-label="D และ N กลับหน้าหลัก"><span>D</span><span>N</span></a>
     <nav class="menu" aria-label="เมนูหลัก">
       <a href="#home">หน้าหลัก</a>
+      <a href="#casual">ภาพของเรา</a>
       <a href="#ceremony">กำหนดการ</a>
       <a href="#location">สถานที่จัดงาน</a>
-      <a href="#gallery">ภาพความทรงจำ</a>
+      <a href="#gallery">ชุดไทย</a>
       <a href="#song">เพลงของเรา</a>
     </nav>
     <a class="pill" href="#thanks">RSVP <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.7a4.3 4.3 0 0 1 7.5 2.6c0 5.6-7.5 10.2-7.5 10.2Z"/></svg></a>
     <button class="burger" id="burger" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <div class="drawer" id="drawer">
-      <a href="#home">หน้าหลัก</a><a href="#invite">การ์ดเชิญ</a><a href="#ceremony">กำหนดการ</a><a href="#location">สถานที่จัดงาน</a><a href="#gallery">ภาพความทรงจำ</a><a href="#song">เพลงของเรา</a>
+      <a href="#home">หน้าหลัก</a><a href="#invite">การ์ดเชิญ</a><a href="#casual">ภาพของเรา</a><a href="#ceremony">กำหนดการ</a><a href="#location">สถานที่จัดงาน</a><a href="#gallery">ชุดไทย</a><a href="#song">เพลงของเรา</a>
       <a class="pill" href="#thanks">RSVP</a>
     </div>
   </div>
@@ -184,6 +185,20 @@
         <span class="couple-amp" aria-hidden="true">&amp;</span>
         <p class="person"><span class="person-role">เจ้าบ่าว</span>นายวันชนะ ห้วยทราย<span class="nick">(ดอลลาร์)</span></p>
       </div>
+    </div>
+  </section>
+
+  <!-- Casual outfit gallery: photo-book grid (photos come from casualGallery in js/config.js) -->
+  <section class="casual band" id="casual" aria-labelledby="casual-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label reveal">Just Us</p>
+        <h2 class="h2 reveal" id="casual-title">เสื้อขาว ยีนส์ฟ้า</h2>
+        <p class="sec-sub reveal">แตะภาพเพื่อดูขนาดใหญ่</p>
+        <span class="stitch reveal" aria-hidden="true"></span>
+      </div>
+      <div class="jg reveal" data-gallery="casualGallery" aria-label="เสื้อขาว ยีนส์ฟ้า"></div>
+      <div class="jg-more" hidden><button class="btn-line" type="button">ดูทั้งหมด <span data-total></span> ภาพ</button></div>
     </div>
   </section>
 
