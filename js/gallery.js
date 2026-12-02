@@ -22,7 +22,7 @@
     btn.append(img);
     btn.addEventListener("click", () => {
       if (i !== active) { go(i); return; } // first tap centers, second opens
-      openLightbox(i);
+      window.PhotoViewer.open(photos, i, btn);
     });
     track.append(btn);
   });
@@ -62,42 +62,4 @@
   setActive(0);
   addEventListener("load", () => go(0), { once: true });
 
-  // Lightbox
-  const box = document.getElementById("lightbox");
-  const boxImg = document.getElementById("lightbox-img");
-  const boxCount = document.getElementById("lb-count");
-  let current = 0;
-  function show(i) {
-    current = (i + total) % total;
-    boxImg.src = photos[current].src;
-    boxImg.alt = photos[current].alt || "";
-    boxCount.textContent = `${pad(current + 1)} / ${pad(total)}`;
-  }
-  function openLightbox(i) {
-    show(i);
-    if (typeof box.showModal === "function") box.showModal(); else box.setAttribute("open", "");
-  }
-  function closeLightbox() {
-    if (typeof box.close === "function") box.close(); else box.removeAttribute("open");
-    go(current);
-  }
-  document.getElementById("lb-close").addEventListener("click", closeLightbox);
-  document.getElementById("lb-prev").addEventListener("click", () => show(current - 1));
-  document.getElementById("lb-next").addEventListener("click", () => show(current + 1));
-  box.addEventListener("click", e => { if (e.target === box) closeLightbox(); });
-  box.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") show(current + 1);
-    if (e.key === "ArrowLeft") show(current - 1);
-  });
-  box.addEventListener("close", () => go(current));
-
-  // Swipe inside the lightbox
-  let startX = null;
-  box.addEventListener("touchstart", e => { startX = e.touches[0].clientX; }, { passive: true });
-  box.addEventListener("touchend", e => {
-    if (startX === null) return;
-    const dx = e.changedTouches[0].clientX - startX;
-    if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
-    startX = null;
-  });
 })();
