@@ -83,10 +83,10 @@ Everything below is for maintaining the site.
 ## Guest experience
 1. **Opening cover:** the guest taps the D&N seal, the card lifts away and music starts (if a song is set).
 2. **Hero:** names, date, live countdown to the first ceremony (09.09 น.) and an add-to-Google-Calendar link, with the couple photo on the right.
-3. **Casual outfit gallery** (“Just Us · เสื้อขาว ยีนส์ฟ้า”): a photo-book grid on a light denim background. Tap a photo to open the full-screen viewer: swipe or use the arrows, pinch or double tap to zoom, play a slideshow, or see all photos as a grid. On phones the grid shows three rows and a “ดูทั้งหมด” button.
+3. **Thai outfit gallery** (“Wedding Look · ชุดไทยวันวิวาห์”): a photo-book grid. Tap a photo to open the full-screen viewer: swipe or use the arrows, pinch or double tap to zoom, play a slideshow, or see all photos as a grid.
 4. **Ceremony schedule** with illustrated icons.
 5. **Location:** photo, address, Google Maps button, copy-address button and a small map (a real embedded map if `googleMapsEmbedUrl` is set).
-6. **Thai outfit gallery** (“Wedding Look · ชุดไทยวันวิวาห์”): the same grid and viewer.
+6. **Casual outfit gallery** (“Just Us · เสื้อขาว ยีนส์ฟ้า”): the same grid and viewer on a light denim background. On phones it shows three rows and a “ดูทั้งหมด” button.
 7. **Our song** card, **dress code** (tap the swatches) and a thank-you footer with the hashtag and the apology line from the printed card.
 
 A link straight to a section (e.g. `…/#location`) skips the cover. On phones the menu is behind the hamburger button.
